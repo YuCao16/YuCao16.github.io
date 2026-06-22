@@ -23,16 +23,31 @@ My research aim is to answer the question: In what ways can large language model
 
 
 # 🔥 News
+- *2026.06*: &nbsp;🎉🎉 One paper was accepted to **ICML'26**!
 - *2025.03*: &nbsp;🎉🎉 Two papers were accepted to **CVPR'25**!
 - *2024.10*: &nbsp;🎉🎉 One paper was accepted to **WACV'25 <span style="color:red">(Oral)</span>**!
 - *2024.07*: &nbsp;🎉🎉 One paper was accepted to **ECCV'24**!
 
 # 📝 Publications 
 
+# 📝 Publications
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2026</div><img src='images/LiteVSR.png' alt="ICML2026" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[LiteVSR: Unleashing the Potential of Frozen Diffusion Transformers for Video Super-Resolution](https://arxiv.org/abs/2606.09250)
+**ICML 2026**
+
+**Yu Cao**, Ziquan Liu, Zhensong Zhang, Jiankang Deng, Shaogang Gong, Jifei Song
+
+[**Project**](https://yucao16.github.io/LiteVSR/) **|** [**Code**](https://github.com/YuCao16/LiteVSR)
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2025</div><img src='images/ASCED.png' alt="CVPR2025" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[Temporal Score Analysis for Understanding and Correcting Diffusion Artifacts](https://arxiv.org/pdf/2503.16218)  
+[Temporal Score Analysis for Understanding and Correcting Diffusion Artifacts](https://arxiv.org/pdf/2503.16218)
 **CVPR 2025 (Poster)**
 
 **Yu Cao**, Zengqun Zhao, Ioannis Patras, Shaogang Gong
@@ -80,12 +95,12 @@ Zengqun Zhao, **Yu Cao**, Shaogang Gong, Ioannis Patras
 # 🎖 Honors and Awards
 - *2021.12* Computer Science **Dean's list**, University College London, UK.
 
-# 📖 Educations
-- *2023.09 - Now, PhD, Queen Mary University of London (QMUL), London, UK.
+# 📖 Education
+- *2023.09 - Now*, PhD, Queen Mary University of London (QMUL), London, UK.
 - *2020.09 - 2021.09*, Master (Distinct GPA 4.0), University College London (UCL), London, UK.
 - *2016.09 - 2020.09*, Bachelor (First-Class Honours, GPA 4.0), University of Liverpool, Liverpool, UK.
 
 # 💻 Internships
 - *2025.09 - Now*, Research Intern, Huawei Darwin Research Centre, UK.
 - *2024.06 - 2024.12*, Research Assistant, Digital Environment Research Institute (QMUL), UK.
-- *2023.12 - 2024.05*, Research Asistant, Scalpel Limited, UK.
+- *2023.12 - 2024.05*, Research Assistant, Scalpel Limited, UK.
