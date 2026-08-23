@@ -30,13 +30,23 @@ My research aim is to answer the question: In what ways can large language model
 
 # 📝 Publications 
 
-# 📝 Publications
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Arxiv</div><img src='images/JudgeFit.png' alt="Arxiv" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Each Judge Its Own Yardstick: Discovering Per-VLM Taxonomies for Physical Video Evaluation](https://arxiv.org/abs/2606.22918)
+**Under Review**
+
+**Yu Cao**, Ziquan Liu, Zhensong Zhang, Jiankang Deng, Shaogang Gong, Jifei Song
+
+[**Project**](https://yucao16.github.io/JudgeFit/) **|** [**Code**](https://github.com/YuCao16/JudgeFit)
+</div>
+</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2026</div><img src='images/LiteVSR.png' alt="ICML2026" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [LiteVSR: Unleashing the Potential of Frozen Diffusion Transformers for Video Super-Resolution](https://arxiv.org/abs/2606.09250)
-**ICML 2026**
+**ICML 2026 (Poster)**
 
 **Yu Cao**, Ziquan Liu, Zhensong Zhang, Jiankang Deng, Shaogang Gong, Jifei Song
 
