@@ -111,6 +111,7 @@ Zengqun Zhao, **Yu Cao**, Shaogang Gong, Ioannis Patras
 - *2016.09 - 2020.09*, Bachelor (First-Class Honours, GPA 4.0), University of Liverpool, Liverpool, UK.
 
 # 💻 Internships
-- *2025.09 - Now*, Research Intern, Huawei Darwin Research Centre, UK.
+- *2026.10 - Now*, Research Intern, Canva Research, UK.
+- *2025.09 - 2026.10*, Research Intern, Huawei Darwin Research Centre, UK.
 - *2024.06 - 2024.12*, Research Assistant, Digital Environment Research Institute (QMUL), UK.
 - *2023.12 - 2024.05*, Research Assistant, Scalpel Limited, UK.
