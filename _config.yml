@@ -32,7 +32,7 @@ author:
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=JQ6OT8MAAAAJ"
   email            : "yu.cao@qmul.ac.uk"
-  researchgate     : "https://www.researchgate.net/profile/Yu-Cao-156"
+  researchgate     :
   uri              :
   bitbucket        :
   codepen          :
@@ -48,7 +48,7 @@ author:
   lastfm           :
   linkedin         : "yu-cao-8a0715225"
   dblp             : # e.g., "https://dblp.org/pid/xx/xxxx.html"
-  orcid            : "https://orcid.org/0009-0003-9128-1775"
+  orcid            :
   pinterest        :
   soundcloud       :
   stackoverflow    : # http://stackoverflow.com/users/123456/username

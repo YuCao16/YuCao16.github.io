@@ -17,9 +17,9 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-Currently, I am a third-year PhD student in Computer Science at the Computer Vision Group in the School of Electronic Engineering and Computer Science at the Queen Mary University of London, under the supervision of [Prof. Shaogang Gong](https://ssgong.github.io/).
+Currently, I am a final-year PhD student in Computer Science at the Computer Vision Group in the School of Electronic Engineering and Computer Science at the Queen Mary University of London, under the supervision of [Prof. Shaogang Gong](https://ssgong.github.io/).
 
-My research aim is to answer the question: In what ways can large language models be optimally utilized to facilitate multimodal learning in fine-grained unsupervised domain adaptation and domain generalization? Consequently, I am deeply interested in generative models, multimodal, and domain generalization.
+My research focuses on **generative models**, particularly **video generation** and its **evaluation and alignment**. Recently, I have been working on assessing physical plausibility in generated videos, efficient fine-tuning of large diffusion transformers, and learned reward models for reinforcement-learning post-training of generative models. Previously, I worked on leveraging vision-language models for domain adaptation and domain generalization.
 
 
 # 🔥 News
